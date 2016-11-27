@@ -1,10 +1,10 @@
-Welcome to the WiWan wiki!
+**Welcome to the WiWan wiki!**
 
-1. Hardware overview:
+**1. Hardware overview:**
   - Base on RFM69H module and STM32F030 MCU from ST.
   - 1 UART for interface.
   - 2 LED indicator incoming data and sending data.
-2. Software feature:
+**2. Software feature:**
   - Support WiWan low-level protocol.
     + Ping command.
     + Scan device command.
